@@ -7,7 +7,7 @@ public class Main {
     System.out.println("Hello world JPWP2!");
   }
 
-  // @Test
+  // @Test1
   // void addition() {
   //     assertEquals(2, 1 + 1);
   // }
